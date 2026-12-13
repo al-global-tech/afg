@@ -1,7 +1,7 @@
 # Awesome Free GenAI
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
-![Tools](https://img.shields.io/badge/Tools-152-blueviolet)
+![Tools](https://img.shields.io/badge/Tools-154-blueviolet)
 [![Build & Deploy](https://github.com/roaryxy/awesome-free-genai/actions/workflows/build-and-deploy.yml/badge.svg)](https://github.com/roaryxy/awesome-free-genai/actions/workflows/build-and-deploy.yml)
 
 > A curated list of generative AI agents, applications, and infrastructure with free tiers.
@@ -664,6 +664,14 @@
 **[Hark](https://hark.com/)** :us:
 - 📝 Personal AI assistant for web, iOS, and Android whose Handoff agent runs a cloud browser to book travel, order food, and sort email.
 - 🆓 Free plan with all features and no ads; paid plans add 2x or 10x usage.
+
+**[Today AI](https://today.ai/)** :us:
+- 📝 Personal AI assistant app with persistent memory of your routines, contacts, and goals that completes tasks and acts proactively.
+- 🆓 Free plan with limited usage.
+
+**[Pickle](https://pickle.com/)** :us:
+- 📝 Personal AI agent app that takes instructions by message and makes phone calls, orders, and bookings on your behalf.
+- 🆓 Free plan with a daily usage limit.
 
 
 ## 📄 Document AI
