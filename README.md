@@ -1,7 +1,7 @@
 # Awesome Free GenAI
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
-![Tools](https://img.shields.io/badge/Tools-154-blueviolet)
+![Tools](https://img.shields.io/badge/Tools-158-blueviolet)
 [![Build & Deploy](https://github.com/roaryxy/awesome-free-genai/actions/workflows/build-and-deploy.yml/badge.svg)](https://github.com/roaryxy/awesome-free-genai/actions/workflows/build-and-deploy.yml)
 
 > A curated list of generative AI agents, applications, and infrastructure with free tiers.
@@ -104,6 +104,10 @@
 **[Intern InkStone](https://discovery.intern-ai.org.cn/)** :cn:
 - 📝 AI research platform for deep research, literature discovery, and research report generation.
 - 🆓 Free web access with account-based usage limits.
+
+**[Bohrium](https://www.bohrium.com/)** :cn:
+- 📝 AI-for-science research platform from DP Technology with literature search, deep research, a knowledge base, and an AI mentor.
+- 🆓 Free plan with daily credits for literature search, knowledge base, and journals; no credit card required.
 
 
 ## 🌐 Browser Agents
@@ -452,6 +456,10 @@
 - 📝 AI image generation platform focused on controllable, high-resolution creative workflows with code-like editing.
 - 🆓 Free accounts receive an introductory allocation of creative energy and a daily refresh thereafter.
 
+**[Fish Audio](https://fish.audio/)** :us:
+- 📝 AI voice platform for text-to-speech, voice cloning, speech-to-text, and voice agents in many languages.
+- 🆓 Free plan with 8,000 credits per month (about 7 minutes of audio) for personal, non-commercial use; no credit card required.
+
 **[Murf AI](https://murf.ai)** :us:
 - 📝 AI voice generator for voiceovers, presentations, and videos with 200+ voices across 20+ languages.
 - 🆓 Free plan with limited voice generation minutes.
@@ -672,6 +680,14 @@
 **[Pickle](https://pickle.com/)** :us:
 - 📝 Personal AI agent app that takes instructions by message and makes phone calls, orders, and bookings on your behalf.
 - 🆓 Free plan with a daily usage limit.
+
+**[Pally](https://pally.com/)** :us:
+- 📝 Personal AI assistant you text on iMessage, WhatsApp, or Telegram to handle bookings, calls, reminders, and connected apps.
+- 🆓 Free plan with almost unlimited usage, all app connections, unlimited automations, and no credit card required.
+
+**[Gemini Agent](https://gemini.google.com/agent)** :us:
+- 📝 Google's proactive assistant that runs background tasks across Gmail, Calendar, and Drive in one ongoing conversation.
+- 🆓 Free for users 18 and older with personal Google accounts in the US, Canada, Australia, and South Korea, with usage limits.
 
 
 ## 📄 Document AI
