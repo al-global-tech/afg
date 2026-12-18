@@ -1,7 +1,7 @@
 # Awesome Free GenAI
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
-![Tools](https://img.shields.io/badge/Tools-158-blueviolet)
+![Tools](https://img.shields.io/badge/Tools-164-blueviolet)
 [![Build & Deploy](https://github.com/roaryxy/awesome-free-genai/actions/workflows/build-and-deploy.yml/badge.svg)](https://github.com/roaryxy/awesome-free-genai/actions/workflows/build-and-deploy.yml)
 
 > A curated list of generative AI agents, applications, and infrastructure with free tiers.
@@ -162,6 +162,14 @@
 - 📝 Mozilla's web access API for AI agents with research, extract, generate, and browser automation endpoints.
 - 🆓 10,000 free credits for new accounts, no credit card required.
 
+**[Context.dev](https://www.context.dev/)** :us:
+- 📝 Web context API for AI agents with scrape, crawl, search, and extract endpoints, plus brand and company data.
+- 🆓 Free plan with 1,000 credits per month and 2 concurrent requests; no credit card required.
+
+**[Treg](https://treg.to/)** :globe_with_meridians:
+- 📝 Pay-per-call gateway that gives AI agents one key for thousands of data sources and tools, with no markup on provider rates.
+- 🆓 One-time $1 free credit for new accounts; no subscription, billed per call.
+
 
 ## 🤖 General-Purpose Agents
 
@@ -242,6 +250,10 @@
 **[Amazon Quick](https://quick.aws.com/)** :us:
 - 📝 AWS agentic AI assistant for chat, in-depth research, documents, web apps, and flows that automate repetitive tasks, on desktop and web.
 - 🆓 Free plan for 1 user with 1 GB of index storage; new customers also get a 30-day trial with no credit card.
+
+**[Compose AI](https://www.compose.ai/)** :us:
+- 📝 AI writing assistant as a Chrome extension that drafts text and autocompletes sentences as you type across web apps.
+- 🆓 Free plan with monthly limits on AI-generated words; a premium plan adds more usage.
 
 
 ## 🎙️ Voice Agents
@@ -362,6 +374,10 @@
 - 📝 Firecracker microVM sandbox infrastructure for AI agents with programmatic execution, tools, and document-processing APIs.
 - 🆓 Free plan includes 2 concurrent sandboxes with 1 core, 1 GB RAM, 10 GB disk, and sessions up to 2 hours.
 
+**[Luxor](https://luxor.ai/)** :us:
+- 📝 Agent cloud with Linux sandboxes for AI agents and untrusted code, GitHub Actions runners, and automated pull request review.
+- 🆓 Starter plan with no monthly fee and $100 in free credit once you add a card.
+
 
 ## 🛠️ Full Stack Agents
 
@@ -414,6 +430,10 @@
 **[Anything](https://www.anything.com/)** :us:
 - 📝 AI app builder that turns prompts into full mobile apps, websites, tools, and products with built-in database, publishing, AI integrations, and code generation.
 - 🆓 Free plan with 3K monthly credits, daily credits up to 10K per month, chat and generation, publishing, and AI integrations.
+
+**[Converge AI](https://converge.ai/)** :us:
+- 📝 AI platform with one shared credit pool for Enter Pro (app and website builder), Framia Pro (ad and video studio), and agent workspaces.
+- 🆓 Free credits on signup plus daily check-in credits.
 
 
 ## 🎬 Multimedia Generation
@@ -688,6 +708,10 @@
 **[Gemini Agent](https://gemini.google.com/agent)** :us:
 - 📝 Google's proactive assistant that runs background tasks across Gmail, Calendar, and Drive in one ongoing conversation.
 - 🆓 Free for users 18 and older with personal Google accounts in the US, Canada, Australia, and South Korea, with usage limits.
+
+**[MyCo](https://myco.com/)** :us:
+- 📝 AI assistant for small businesses that you text to handle daily briefings, lead replies, follow-ups, reminders, and invoices.
+- 🆓 Free plan with 1,000 credits per month via text, iMessage, WhatsApp, or browser; no credit card required.
 
 
 ## 📄 Document AI
